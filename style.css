@@ -305,6 +305,16 @@ background-color: #c94530;
 
 /* ─── DÉFI 6 — Les finitions du formulaire ───────────────── */
 
+input::placeholder{
+color: rgb(211, 204, 204);
+font-style: italic;
+}
+
+.requis::after{
+  content:"*";
+  color: #c94530;
+}
+
 /* ─── BONUS A — Les liens externes ───────────────────────── */
 
 /* ─── BONUS B — Le trait sous les titres ─────────────────── */
