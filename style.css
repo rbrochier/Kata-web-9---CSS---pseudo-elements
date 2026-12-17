@@ -305,7 +305,7 @@ background-color: #c94530;
 
 /* ─── DÉFI 6 — Les finitions du formulaire ───────────────── */
 
-input::placeholder{
+::placeholder{
 color: rgb(211, 204, 204);
 font-style: italic;
 }
