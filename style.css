@@ -317,4 +317,22 @@ font-style: italic;
 
 /* ─── BONUS A — Les liens externes ───────────────────────── */
 
+
+.lien-externe::after{
+  content: "↗ " attr(data-source);
+  color: #6b6b6b;
+  font-size: 0.3rem;
+  margin-left: 5px;
+}
+
 /* ─── BONUS B — Le trait sous les titres ─────────────────── */
+
+.titre-section::after{
+  content: "";
+  display: block;
+  background-color: rgb(210, 40, 40);
+  margin-top: 4px;
+  width: 65px;
+  height: 8px;
+ 
+}
